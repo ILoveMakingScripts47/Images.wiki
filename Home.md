@@ -1,0 +1,1 @@
+![MysteryBoxOpening](https://github.com/ILoveMakingScripts47/Images/assets/141616546/ecfbdaa0-4a9b-4e71-b0c7-96aabe224af0)
